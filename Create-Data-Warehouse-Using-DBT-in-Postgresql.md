@@ -10,4 +10,11 @@
 4. Install DBT `pip install dbt-core dbt-postgres`
 
 # ============ DBT Setup Part ============ 
-1. 
+1. Change your terminal directory to your project directory
+2. Initialize DBT project dbt init
+3. To validate connection change directory to the root project and run dbt debug
+4. Run your first model dbt run -s my_first_dbt_model
+5. If database not found don't forget to create it first using CREATE DATABASE <DB_NAME>;
+6. Setup profiles.yml https://docs.getdbt.com/docs/core/connect-data-platform/snowflake-setup
+7. Setup sources https://docs.getdbt.com/docs/build/sources
+
