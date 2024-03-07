@@ -26,3 +26,18 @@
 7. Setup sources https://docs.getdbt.com/docs/build/sources
 8. Once the model was ran open dbt UI `dbt docs generate` then run `dbt docs serve`
 
+
+# =========== BUILD DATA WAREHOUSE ============
+1. Change directory to `dbt_project`
+2. Create `intermediete` directory inside `models` directory:
+   - Create `dim_customer.sql`
+   - Create `dim_time.sql`
+   - Create `dim_product.sql`
+   - Create `fact_sales.sql`
+3. Create `mart` directory inside `models` directory:
+   - Create `mart_revenue_monthly.sql`
+4. Run this command in the terminal to build model `dbt run`
+5. Run this command to generate DBT documentation `dbt docs generate`
+6. Run this command to generate DBT UI `dbt docs serve --port 8080` 
+
+
