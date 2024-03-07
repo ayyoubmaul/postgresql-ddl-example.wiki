@@ -9,6 +9,13 @@
 3. Activate virtual environment `source env/bin/activate`
 4. Install DBT `pip install dbt-core dbt-postgres`
 
+# ============ WINDOWS ===================
+1. Create your project directory
+2. Run `pip install virtualenv` in Shell CMD
+3. In Shell run `cd my-project`
+4. Run `virtualenv --python C:\Path\To\Python\python.exe env`
+5. Activate `.\env\Scripts\activate`
+
 # ============ DBT Setup Part ============ 
 1. Change your terminal directory to your project directory
 2. Initialize DBT project dbt init
