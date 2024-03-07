@@ -24,4 +24,5 @@
 5. If database not found don't forget to create it first using `CREATE DATABASE <DB_NAME>;`
 6. Setup profiles.yml https://docs.getdbt.com/docs/core/connect-data-platform/snowflake-setup
 7. Setup sources https://docs.getdbt.com/docs/build/sources
+8. Once the model was ran open dbt UI `dbt docs generate` then run `dbt docs serve`
 
