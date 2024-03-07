@@ -6,7 +6,7 @@
 # ============ DBT Installation Part ============ 
 1. Create your project directory on your local laptop
 2. Create Python virtual environment `python3 -m venv env`
-3. Activate virtual environment `source venv/bin/activate`
+3. Activate virtual environment `source env/bin/activate`
 4. Install DBT `pip install dbt-core dbt-postgres`
 
 # ============ DBT Setup Part ============ 
